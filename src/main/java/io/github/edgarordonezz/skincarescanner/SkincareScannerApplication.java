@@ -1,4 +1,4 @@
-package com.edgar.skincarescanner;
+package io.github.edgarordonezz.skincarescanner;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

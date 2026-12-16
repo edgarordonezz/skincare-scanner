@@ -1,4 +1,4 @@
-package com.edgar.skincarescanner;
+package io.github.edgarordonezz.skincarescanner;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
