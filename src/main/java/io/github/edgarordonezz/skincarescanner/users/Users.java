@@ -25,7 +25,7 @@ public class Users {
     protected Users() {}
 
     public Users(String email, String passwordHash) {
-        this.email = email;
+        this.email = email.trim().toLowerCase();
         this.passwordHash = passwordHash;
     }
     public Long getId() { return id; }
